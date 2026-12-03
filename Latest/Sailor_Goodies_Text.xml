@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<BaseGameText>
+		<Row Tag="LOC_WGH_FLOAT_RESOURCE">
+			<Text>[COLOR_LIGHTBLUE]You are granted a random resource.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_UNIT">
+			<Text>[COLOR_LIGHTBLUE]You are granted a random unique unit.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_IMPROVEMENT">
+			<Text>[COLOR_LIGHTBLUE]You are granted a random unique improvement.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_SIGHT">
+			<Text>[COLOR_LIGHTBLUE]Your unit receives [ICON_Ability] Wilderness Training.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAILOR_GOODY_WILDERNESS_NAME">
+			<Text>Wilderness Training</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAILOR_GOODY_WILDERNESS_DESCRIPTION">
+			<Text>+2 Sight. Can see through features.</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_POLICY">
+			<Text>[COLOR_LIGHTBLUE]You are granted a random [ICON_Policy] Policy.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_FORMATION">
+			<Text>[COLOR_LIGHTBLUE]Your unit has its [ICON_Corps] Formation upgraded.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_WONDER">
+			<Text>[COLOR_LIGHTBLUE]You discover a new natural wonder.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_CITYSTATE">
+			<Text>[COLOR_LIGHTBLUE]You learn of a new city-state.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_SPY">
+			<Text>[COLOR_LIGHTBLUE]You are granted a Spy.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_PRODUCTION">
+			<Text>[COLOR_LIGHTBLUE]You are granted a burst of [ICON_Production] Production.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_TELEPORT">
+			<Text>[COLOR_LIGHTBLUE]Your unit embarks upon an expedition.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_FALLBACK">
+			<Text>[COLOR_LIGHTBLUE]Reward blocked. Unique unit spawned instead.</Text>
+		</Row>
+		<!--ARGH Support-->
+		<Row Tag="LOC_SAILOR_WGH_ARGH_TELEPORT">
+			<Text>Teleported!</Text>
+		</Row>
+	</BaseGameText>
+	<LocalizedText>
+		<!-- en_US -->
+		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_5_CHAPTER_CONTENT_PARA_1" Language="en_US">
+			<Text>Tribal Villages are less civilized than other civilizations, but are friendly nonetheless. Visiting tribal villages provide a random benefit to the civilization of the unit that first enters their tile. The village disappears after its gifts have been claimed. Gifts include survivors, such as Builders or Traders, technology or technology boosts, military units, [ICON_Faith] Faith, [ICON_Gold] Gold, [ICON_GreatWork_Relic] Relics, or civic boosts.[NEWLINE][NEWLINE] If by chance you stumble upon a wondrous tribal village, your benefits include a random unit or improvement from any civilization, a random resource or policy, wilderness training, a meeting with an unmet city-state, knowledge of an undiscovered wonder, a formation upgrade, a Spy, a burst of Production, or if enabled, a guide to a far off land.</Text>
+		</Replace>
+		<!-- de_DE -->
+		<Row Tag="LOC_WGH_FLOAT_RESOURCE" Language="de_DE">
+			<Text>[COLOR_LIGHTBLUE]Sie erhalten eine zufällige Ressource.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_UNIT" Language="de_DE">
+			<Text>[COLOR_LIGHTBLUE]Sie erhalten eine zufällige einzigartige Einheit.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_IMPROVEMENT" Language="de_DE">
+			<Text>[COLOR_LIGHTBLUE]Sie erhalten eine zufällige Verbesserung.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_SIGHT" Language="de_DE">
+			<Text>[COLOR_LIGHTBLUE]Ihre Einheit erhält [ICON_Ability] Wildnistraining.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAILOR_GOODY_WILDERNESS_NAME" Language="de_DE">
+			<Text>Wildnistraining</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAILOR_GOODY_WILDERNESS_DESCRIPTION" Language="de_DE">
+			<Text>+2 Sicht. Kann durch Wälder sehen.</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_POLICY" Language="de_DE">
+			<Text>[COLOR_LIGHTBLUE]Sie erhalten eine zufällige [ICON_Policy] Politik.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_FORMATION" Language="de_DE">
+			<Text>[COLOR_LIGHTBLUE]Ihre Einheit hat ihre [ICON_Corps] Formation verbessert.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_WONDER" Language="de_DE">
+			<Text>[COLOR_LIGHTBLUE]Sie entdecken ein neues Naturwunder.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_CITYSTATE" Language="de_DE">
+			<Text>[COLOR_LIGHTBLUE]Sie lernen einen neuen Stadtstaat kennen.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_SPY" Language="de_DE">
+			<Text>[COLOR_LIGHTBLUE]Sie erhalten einen Spion.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_PRODUCTION" Language="de_DE">
+			<Text>[COLOR_LIGHTBLUE]Sie erhalten einen [ICON_Production] Produktionsschub.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_TELEPORT" Language="de_DE">
+			<Text>[COLOR_LIGHTBLUE]Ihre Einheit bricht zu einer Expedition auf.[ENDCOLOR]</Text>
+		</Row>
+		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_5_CHAPTER_CONTENT_PARA_1" Language="de_DE">
+			<Text>Stammesdörfer sind weniger entwickelt als andere Zivilisationen, sind aber dennoch freundlich. Der Besuch von Stammesdörfern verschafft der Zivilisation der Einheit, die ihr Feld zuerst betritt, einen zufälligen Vorteil. Das Dorf verschwindet, nachdem seine Geschenke in Anspruch genommen wurden. Zu den Geschenken gehören Überlebende, wie z.B. Handwerker oder Händler, Technologien oder Technologieschübe, Militäreinheiten, [ICON_Faith] Glaube, [ICON_Gold] Gold, [ICON_GreatWork_Relic] Reliquien oder Ausrichtungssschübe. [NEWLINE][NEWLINE] Wenn du durch Glück auf ein geheimnisvolles Stammesdorf stößt, erhältst du eine zufällige Einheit oder Verbesserung einer beliebigen Zivilisation, eine zufällige Ressource oder Politik, Wildnistraining, ein Treffen mit einem unentdeckten Stadtstaat, Wissen über ein unentdecktes Naturwunder, eine Verbesserung der Formation, einen Spion, einen Produktionsschub oder, falls aktiviert, einen Führer in ein fernes Land.</Text>
+		</Replace>
+		<!-- zh_Hans_CN -->
+		<Row Tag="LOC_WGH_FLOAT_RESOURCE" Language="zh_Hans_CN">
+			<Text>[COLOR_LIGHTBLUE]您获得了一种随机资源。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_UNIT" Language="zh_Hans_CN">
+			<Text>[COLOR_LIGHTBLUE]您获得了一个随机特色单位。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_IMPROVEMENT" Language="zh_Hans_CN">
+			<Text>[COLOR_LIGHTBLUE]您获得了一座随机特色改良设施。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_SIGHT" Language="zh_Hans_CN">
+			<Text>[COLOR_LIGHTBLUE]您的单位获得了 [ICON_Ability] 荒野训练强化。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAILOR_GOODY_WILDERNESS_NAME" Language="zh_Hans_CN">
+			<Text>荒野训练</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAILOR_GOODY_WILDERNESS_DESCRIPTION" Language="zh_Hans_CN">
+			<Text>+2视野。地貌不妨碍视野。</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_POLICY" Language="zh_Hans_CN">
+			<Text>[COLOR_LIGHTBLUE]您获得了一个随机 [ICON_Policy] 政策。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_FORMATION" Language="zh_Hans_CN">
+			<Text>[COLOR_LIGHTBLUE]您的单位的 [ICON_Corps] 军团级别升级了。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_WONDER" Language="zh_Hans_CN">
+			<Text>[COLOR_LIGHTBLUE]您发现了一座新的自然奇观。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_CITYSTATE" Language="zh_Hans_CN">
+			<Text>[COLOR_LIGHTBLUE]您听闻一座新的城邦。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_SPY" Language="zh_Hans_CN">
+			<Text>[COLOR_LIGHTBLUE]您获得了一个间谍。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_PRODUCTION" Language="zh_Hans_CN">
+			<Text>[COLOR_LIGHTBLUE]您获得了一次性的 [ICON_Production] 生产力加成。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_TELEPORT" Language="zh_Hans_CN">
+			<Text>[COLOR_LIGHTBLUE]您的单位出发远行。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_FALLBACK" Language="zh_Hans_CN">
+			<Text>[COLOR_LIGHTBLUE]无法正常获得奖励。改为获得一个特色单位。[ENDCOLOR]</Text>
+		</Row>
+		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_5_CHAPTER_CONTENT_PARA_1" Language="zh_Hans_CN">
+			<Text>部落村庄的文明程度不及其他文明，但却十分友好。文明的单位首次造访部落村庄时将获得随机奖励。村庄的奖励被领取后，其便会从地图上消失。奖励包括幸存者（如建造者或商人）、科技或科技提升、军事单位、[ICON_Faith] 信仰值、[ICON_Gold] 金币、[ICON_GreatWork_Relic] 遗物、市政提升、[ICON_Envoy] 使者、总督头衔、[ICON_Favor] 外交支持，以及战略资源。[NEWLINE][NEWLINE]若您有幸踏足一处奇妙部落村庄，您将有机会获得来自任意文明的随机单位或改良设施、随机的资源或政策、一场与从未遇见的城邦的邂逅、关于未知自然奇观的情报、单位军团级别升级、一个间谍、一次性的生产力加成，又或如果启用的话，一场前往远方土地的指引。</Text>
+		</Replace>
+		<!-- zh_Hans_HK -->
+		<Row Tag="LOC_WGH_FLOAT_RESOURCE" Language="zh_Hant_HK">
+			<Text>[COLOR_LIGHTBLUE]您獲得了一種隨機資源。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_UNIT" Language="zh_Hant_HK">
+			<Text>[COLOR_LIGHTBLUE]您獲得了一個隨機特色單位。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_IMPROVEMENT" Language="zh_Hant_HK">
+			<Text>[COLOR_LIGHTBLUE]您獲得了一座隨機特色改良設施。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_SIGHT" Language="zh_Hant_HK">
+			<Text>[COLOR_LIGHTBLUE]您的單位獲得了 [ICON_Ability] 荒野訓練強化。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAILOR_GOODY_WILDERNESS_NAME" Language="zh_Hant_HK">
+			<Text>荒野訓練</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAILOR_GOODY_WILDERNESS_DESCRIPTION" Language="zh_Hant_HK">
+			<Text>+2視野。地貌不妨礙視野。</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_POLICY" Language="zh_Hant_HK">
+			<Text>[COLOR_LIGHTBLUE]您獲得了一個隨機 [ICON_Policy] 政策。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_FORMATION" Language="zh_Hant_HK">
+			<Text>[COLOR_LIGHTBLUE]您的單位的 [ICON_Corps] 軍團級別升級了。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_WONDER" Language="zh_Hant_HK">
+			<Text>[COLOR_LIGHTBLUE]您發現了一座新的自然奇觀。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_CITYSTATE" Language="zh_Hant_HK">
+			<Text>[COLOR_LIGHTBLUE]您聽聞一座新的城邦。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_SPY" Language="zh_Hant_HK">
+			<Text>[COLOR_LIGHTBLUE]您獲得了一個間諜。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_PRODUCTION" Language="zh_Hant_HK">
+			<Text>[COLOR_LIGHTBLUE]您獲得了一次性的 [ICON_Production] 生產力加成。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_TELEPORT" Language="zh_Hant_HK">
+			<Text>[COLOR_LIGHTBLUE]您的單位出發遠行。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_FALLBACK" Language="zh_Hant_HK">
+			<Text>[COLOR_LIGHTBLUE]無法正常獲得獎勵。改為獲得一個特色單位。[ENDCOLOR]</Text>
+		</Row>
+		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_5_CHAPTER_CONTENT_PARA_1" Language="zh_Hant_HK">
+			<Text>部落村莊沒有其他文明開化，但卻非常友善。拜訪部落村莊能讓首個進入單元格的文明獲得隨機好處。村莊禮品被領取後，該村莊會消失。禮品包括倖存者（比如建造者或商人）、科技或科技提升、軍事單位、[ICON_Faith] 信仰值、[ICON_Gold] 金幣、[ICON_GreatWork_Relic] 遺跡、市政提升、[ICON_Envoy] 使者、行政長官職稱、[ICON_Favor] 外交支持或戰略資源。[NEWLINE][NEWLINE]若您有幸踏足一處奇妙部落村莊，您將有機會獲得來自任意文明的隨機單位或改良設施、隨機的資源或政策、一場與從未遇見的城邦的邂逅、關於未知自然奇觀的情報、單位軍團級別升級、一個間諜、一次性的生產力加成，又或如果啟用的話，一場前往遠方土地的引導。</Text>
+		</Replace>
+		<!-- ja_JP -->
+		<Row Tag="LOC_WGH_FLOAT_RESOURCE" Language="ja_JP">
+			<Text>[COLOR_LIGHTBLUE]ランダムな資源を1つ獲得します。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_UNIT" Language="ja_JP">
+			<Text>[COLOR_LIGHTBLUE]ランダムな固有ユニットを1つ獲得します。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_IMPROVEMENT" Language="ja_JP">
+			<Text>[COLOR_LIGHTBLUE]ランダムな固有施設を1つ獲得します。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_SIGHT" Language="ja_JP">
+			<Text>[COLOR_LIGHTBLUE]あなたのユニットが荒野訓練のレベルアップを獲得します。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAILOR_GOODY_WILDERNESS_NAME" Language="ja_JP">
+			<Text>荒野訓練</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAILOR_GOODY_WILDERNESS_DESCRIPTION" Language="ja_JP">
+			<Text>視界+2。特徴を見通せる。</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_POLICY" Language="ja_JP">
+			<Text>[COLOR_LIGHTBLUE]ランダムな [ICON_Policy] 政策を1つ獲得します。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_FORMATION" Language="ja_JP">
+			<Text>[COLOR_LIGHTBLUE]あなたのユニットの [ICON_Corps]  軍団レベルをアップグレードします。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_WONDER" Language="ja_JP">
+			<Text>[COLOR_LIGHTBLUE]新しい自然遺産を発見します。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_CITYSTATE" Language="ja_JP">
+			<Text>[COLOR_LIGHTBLUE]新しい都市国家を発見しました。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_SPY" Language="ja_JP">
+			<Text>[COLOR_LIGHTBLUE]スパイを1つ獲得します。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_PRODUCTION" Language="ja_JP">
+			<Text>[COLOR_LIGHTBLUE]一時的な [ICON_Production] 生産力ボーナスを発生します。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_TELEPORT" Language="ja_JP">
+			<Text>[COLOR_LIGHTBLUE]あなたのユニットが遠征に出かけます。[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_FALLBACK" Language="ja_JP">
+			<Text>[COLOR_LIGHTBLUE]報酬が阻止されました。代わりにユニークユニットを1つ獲得します。[ENDCOLOR]</Text>
+		</Row>
+		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_5_CHAPTER_CONTENT_PARA_1" Language="ja_JP">
+			<Text>原住民の集落には、文明的とはいえないものの、友好的な人々が住んでいます。原住民の集落が存在するタイルにユニットを移動させれば、ランダムに決定されるさまざまな贈り物を受け取ることができます。贈り物を受け取ると同時に集落は消滅するので、1つの集落から贈り物を受け取れる文明は1つだけです。[NEWLINE]贈り物の内容は、労働者や交易商、技術や技術ブースト、軍事ユニット、 [ICON_Faith] 信仰力、 [ICON_Gold] ゴールド、 [ICON_GreatWork_Relic] 遺物、社会制度ブースト、 [ICON_Envoy] 代表団、総督の称号、 [ICON_Favor] 外交的支持、戦略資源など多岐に渡ります。[NEWLINE][NEWLINE]幸運にも奇妙な原住民の集落に足を踏み入れることができれば、贈り物の内容は、ランダムの文明の固有ユニットや施設、ランダムな資源や政策、これまでに遭遇したことのない都市国家との遭遇、未知の自然遺産に関する情報、軍団レベルのアップグレード、スパイ、一時的な生産力ボーナス、あるいは有効に設定されていれば、遥か彼方の土地へのガイド。</Text>
+		</Replace>
+		<!--ru_RU credit Low poly cat-->
+		<Row Tag="LOC_WGH_FLOAT_RESOURCE" Language="ru_RU">
+			<Text>[COLOR_LIGHTBLUE]Вам предоставлен случайный ресурс.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_UNIT" Language="ru_RU">
+			<Text>[COLOR_LIGHTBLUE]Вам предоставлен уникальный юнит.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_IMPROVEMENT" Language="ru_RU">
+			<Text>[COLOR_LIGHTBLUE]Вам предоставлено уникальное улучшение.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_SIGHT" Language="ru_RU">
+			<Text>[COLOR_LIGHTBLUE][ICON_Ability] Подготовка в дикой местности.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAILOR_GOODY_WILDERNESS_NAME" Language="ru_RU">
+			<Text>Подготовка в дикой местности</Text>
+		</Row>
+		<Row Tag="LOC_ABILITY_SAILOR_GOODY_WILDERNESS_DESCRIPTION" Language="ru_RU">
+			<Text>+2 к радиусу обзора. Может видеть сквозь особенности местности.</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_POLICY" Language="ru_RU">
+			<Text>[COLOR_LIGHTBLUE]Вы получаете случайный [ICON_Policy] политический курс.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_FORMATION" Language="ru_RU">
+			<Text>[COLOR_LIGHTBLUE]Ваш юнит повышает формацию [ICON_Corps].[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_WONDER" Language="ru_RU">
+			<Text>[COLOR_LIGHTBLUE]Вы открываете новое чудо природы.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_CITYSTATE" Language="ru_RU">
+			<Text>[COLOR_LIGHTBLUE]Вы узнаете о новом городе-государстве.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_SPY" Language="ru_RU">
+			<Text>[COLOR_LIGHTBLUE]Вам предоставлен шпион.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_PRODUCTION" Language="ru_RU">
+			<Text>[COLOR_LIGHTBLUE]Вы получаете скачок [ICON_Production] производства.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_TELEPORT" Language="ru_RU">
+			<Text>[COLOR_LIGHTBLUE]Ваш юнит отправляется в экспедицию.[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_WGH_FLOAT_FALLBACK" Language="ru_RU">
+			<Text>[COLOR_LIGHTBLUE]Вам предоставлен уникальный юнит.</Text>
+		</Row>
+		<Row Tag="LOC_SAILOR_WGH_ARGH_TELEPORT" Language="ru_RU">
+			<Text>Телепортация!</Text>
+		</Row>
+		<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_5_CHAPTER_CONTENT_PARA_1" Language="ru_RU">
+			<Text>Племенные поселения менее развиты, чем цивилизации, но вполне дружелюбны. Цивилизация, чей юнит первым окажется на их клетке, получает случайную выгоду. Передав свои дары, поселение исчезает. Дары могут представлять собой гражданские юниты, такие как строители или торговцы, технологию или ее ускорение, военные юниты, очки [ICON_Faith] веры, [ICON_Gold] золото, [ICON_GreatWork_Relic] реликвии, улучшения социальных институтов, послов, губернаторские титулы, мировое влияние и стратегические ресурсы.[NEWLINE][NEWLINE] Если вы случайно наткнетесь на племенное поселение, то получите случайного юнита или уникальное улучшение любой цивилизации, случайный ресурс или политический курс, подготовку в дикой местности, встречу с городом-государством, знание о неизведанном чуде, улучшение формации, шпиона, скачок производства или, если получится, экспедицию в далекие земли.</Text>
+		</Replace>
+	</LocalizedText>
+</GameData>
